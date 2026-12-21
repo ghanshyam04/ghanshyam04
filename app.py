@@ -5,6 +5,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from alert_service import send_email_alert
